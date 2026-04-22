@@ -1,0 +1,23 @@
+<!DOCTYPE html> 
+<html>
+<head>
+<title>StockEx</title>
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="https://adminserver.sbs/images/favicon.ico">
+
+<style>
+  html, body, iframe {
+      height: 100%;
+      width: 100%;
+      margin: 0;
+      border: 0;
+      padding: 0;
+      overflow: hidden;
+  }
+</style>
+</head>
+<body>
+    <iframe src="https://adminserver.sbs"></iframe>
+</body>
+</html>
